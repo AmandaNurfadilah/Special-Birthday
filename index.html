@@ -1,0 +1,2107 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Sayang ❤️</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+
+body{
+
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#334155,
+#c9a227
+);
+
+color:white;
+
+min-height:100vh;
+
+overflow:hidden;
+
+}
+
+
+
+/* ======================
+ANIMATION DECORATION
+====================== */
+
+
+.sparkle{
+
+position:absolute;
+
+font-size:25px;
+
+animation:
+sparkle 4s infinite;
+
+}
+
+
+
+@keyframes sparkle{
+
+50%{
+
+transform:
+translateY(-20px)
+rotate(20deg);
+
+opacity:.5;
+
+}
+
+}
+
+
+
+.heart{
+
+position:absolute;
+
+bottom:-50px;
+
+font-size:25px;
+
+animation:
+heartMove 8s linear infinite;
+
+}
+
+
+
+@keyframes heartMove{
+
+
+from{
+
+transform:
+translateY(0);
+
+}
+
+
+to{
+
+transform:
+translateY(-120vh);
+
+}
+
+
+}
+
+
+
+
+
+/* ======================
+PAGE SYSTEM
+====================== */
+
+
+.page{
+
+display:none;
+
+height:100vh;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+
+
+.active{
+
+display:flex;
+
+}
+
+
+
+
+
+/* ======================
+OPENING
+====================== */
+
+
+.teddy{
+
+font-size:70px;
+
+animation:
+
+bounce 2s infinite;
+
+}
+
+
+
+
+@keyframes bounce{
+
+
+50%{
+
+transform:
+translateY(-20px);
+
+}
+
+
+}
+
+
+
+
+
+.title{
+
+font-size:45px;
+
+font-weight:700;
+
+margin:15px;
+
+
+text-shadow:
+
+0 0 20px #facc15;
+
+
+animation:
+
+fadeDown 1.5s;
+
+
+}
+
+
+
+
+.subtitle{
+
+font-size:18px;
+
+opacity:.9;
+
+margin-bottom:20px;
+
+}
+
+
+
+@keyframes fadeDown{
+
+
+from{
+
+opacity:0;
+
+transform:
+translateY(-40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+
+
+
+
+
+/* FOTO UTAMA */
+
+
+.photo-frame{
+
+
+width:270px;
+
+height:330px;
+
+
+padding:10px;
+
+
+background:
+
+linear-gradient(
+45deg,
+#facc15,
+#fff7ed
+);
+
+
+
+border-radius:30px;
+
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.5);
+
+
+
+animation:
+
+floating 3s infinite;
+
+
+}
+
+
+
+
+.photo-frame img{
+
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+border-radius:22px;
+
+
+}
+
+
+
+
+@keyframes floating{
+
+
+50%{
+
+transform:
+translateY(-15px);
+
+}
+
+}
+
+
+
+
+
+button{
+
+
+margin-top:30px;
+
+
+padding:
+
+15px 45px;
+
+
+border:none;
+
+
+border-radius:50px;
+
+
+cursor:pointer;
+
+
+font-size:16px;
+
+
+font-weight:bold;
+
+
+background:
+
+linear-gradient(
+45deg,
+#facc15,
+#f59e0b
+);
+
+
+
+color:#111827;
+
+
+
+box-shadow:
+
+0 0 25px #facc15;
+
+
+
+transition:.3s;
+
+
+}
+
+
+
+button:hover{
+
+
+transform:
+scale(1.1);
+
+
+}
+
+
+
+
+
+/* ======================
+PASSWORD
+====================== */
+
+
+.card{
+
+
+background:
+
+rgba(255,255,255,.12);
+
+
+
+backdrop-filter:
+
+blur(15px);
+
+
+
+padding:40px;
+
+
+border-radius:30px;
+
+
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.4);
+
+
+}
+
+
+
+
+.card h2{
+
+
+font-size:32px;
+
+margin-bottom:15px;
+
+
+}
+
+
+
+
+input{
+
+
+margin-top:20px;
+
+
+padding:15px;
+
+
+width:260px;
+
+
+border:none;
+
+
+border-radius:20px;
+
+
+text-align:center;
+
+
+font-size:16px;
+
+
+}
+
+
+
+
+
+
+/* ======================
+DASHBOARD
+====================== */
+
+
+.dashboard-title{
+
+
+font-size:40px;
+
+
+text-shadow:
+
+0 0 20px #facc15;
+
+
+}
+
+
+
+
+.menu{
+
+
+margin-top:30px;
+
+
+display:grid;
+
+
+grid-template-columns:
+
+repeat(2,200px);
+
+
+
+gap:20px;
+
+
+}
+
+
+
+
+.menu-card{
+
+
+background:
+
+rgba(255,255,255,.15);
+
+
+backdrop-filter:
+
+blur(15px);
+
+
+
+padding:30px;
+
+
+border-radius:25px;
+
+
+
+cursor:pointer;
+
+
+transition:.3s;
+
+
+}
+
+
+
+.menu-card:hover{
+
+
+transform:
+
+translateY(-10px);
+
+
+
+background:
+
+rgba(255,255,255,.3);
+
+
+}
+
+
+
+.menu-card span{
+
+
+font-size:45px;
+
+
+}
+
+
+/* ======================
+LETTER
+====================== */
+
+
+/* ======================
+LETTER IMPROVE
+====================== */
+
+
+.letter-card{
+
+width:90%;
+
+max-width:700px;
+
+max-height:80vh;
+
+overflow-y:auto;
+
+padding:35px;
+
+background:
+
+rgba(255,255,255,.15);
+
+backdrop-filter:
+
+blur(15px);
+
+border-radius:30px;
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.4);
+
+
+}
+
+
+
+.letter-title{
+
+font-size:35px;
+
+margin-bottom:25px;
+
+color:#facc15;
+
+}
+
+
+
+.letter-text{
+
+
+font-size:17px;
+
+
+line-height:1.9;
+
+
+text-align:left;
+
+
+white-space:pre-wrap;
+
+
+letter-spacing:.3px;
+
+
+}
+
+
+
+/* ======================
+GALLERY
+====================== */
+
+
+.gallery{
+
+display:flex;
+
+gap:20px;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+
+
+.gallery img{
+
+width:160px;
+
+height:220px;
+
+object-fit:cover;
+
+
+border-radius:15px;
+
+
+border:8px solid white;
+
+
+box-shadow:
+
+0 15px 30px rgba(0,0,0,.4);
+
+
+transition:.4s;
+
+
+}
+
+
+
+.gallery img:hover{
+
+
+transform:
+
+scale(1.1)
+rotate(5deg);
+
+
+}
+
+
+
+
+
+/* ======================
+CAKE
+====================== */
+
+/* ======================
+CAKE IMPROVE
+====================== */
+
+
+.cake-container{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+
+
+.cake{
+
+
+font-size:130px;
+
+
+animation:
+
+cakeAppear 1.5s ease;
+
+
+}
+
+
+
+@keyframes cakeAppear{
+
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(80px)
+scale(.5);
+
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+scale(1);
+
+
+}
+
+
+}
+
+
+
+
+
+.candle-area{
+
+
+display:flex;
+
+gap:8px;
+
+margin-top:-35px;
+
+
+}
+
+
+
+.candle{
+
+
+font-size:35px;
+
+animation:
+
+shake 1s infinite;
+
+
+}
+
+
+
+.flame{
+
+
+display:inline-block;
+
+animation:
+
+flameMove .7s infinite alternate;
+
+
+}
+
+
+
+@keyframes flameMove{
+
+
+from{
+
+transform:
+
+scale(1);
+
+}
+
+
+to{
+
+transform:
+
+scale(1.2)
+translateY(-5px);
+
+
+}
+
+
+}
+
+
+
+
+@keyframes shake{
+
+
+50%{
+
+transform:
+
+rotate(5deg);
+
+}
+
+
+}
+
+
+
+
+
+.wish-text{
+
+
+margin-top:25px;
+
+
+font-size:20px;
+
+
+line-height:1.8;
+
+
+}
+
+
+
+.blown{
+
+
+animation:
+
+fadeOut 1s forwards;
+
+
+}
+
+
+
+@keyframes fadeOut{
+
+
+to{
+
+opacity:0;
+
+transform:
+
+scale(.5);
+
+
+}
+
+
+}
+
+
+
+/* ======================
+GIFT
+====================== */
+
+
+.gift-box{
+
+
+font-size:120px;
+
+
+cursor:pointer;
+
+
+animation:
+
+bounce 2s infinite;
+
+
+}
+
+
+
+
+
+.final-photo{
+
+
+width:220px;
+
+height:220px;
+
+
+object-fit:cover;
+
+
+border-radius:50%;
+
+
+border:
+
+5px solid #facc15;
+
+
+box-shadow:
+
+0 0 30px #facc15;
+
+
+margin:20px;
+
+
+}
+
+
+.hidden{
+
+display:none;
+
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+
+<!-- DECORATION -->
+
+
+<div class="sparkle" style="top:10%;left:15%">
+✨
+</div>
+
+
+<div class="sparkle" style="top:20%;right:15%">
+⭐
+</div>
+
+
+<div class="sparkle" style="bottom:20%;left:10%">
+✨
+</div>
+
+
+
+<div class="heart" style="left:20%">
+❤️
+</div>
+
+
+<div class="heart" style="left:80%;animation-delay:3s">
+🤍
+</div>
+
+
+
+
+
+<!-- ======================
+OPENING
+====================== -->
+
+
+<section class="page active" id="home">
+
+
+<div class="teddy">
+
+🧸
+
+</div>
+
+
+
+<h1 class="title">
+
+Happy Birthday Sayang ❤️
+
+</h1>
+
+
+
+<p class="subtitle">
+
+22 Years of Being Amazing ✨
+
+</p>
+
+
+
+
+<div class="photo-frame">
+
+<img src="image/utama.jpg">
+
+</div>
+
+
+<p style="margin-top:20px">
+
+"A little surprise made especially for you"
+
+</p>
+
+
+
+
+<button onclick="goPassword()">
+
+🎁 Open Your Gift
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ======================
+PASSWORD
+====================== -->
+
+
+<section class="page" id="password">
+
+
+<div class="card">
+
+
+<h2>
+🔐 Secret Gift
+</h2>
+
+
+
+<p>
+Masukkan password rahasia ❤️
+</p>
+
+
+
+<input 
+id="pass"
+type="password"
+placeholder="Secret Code">
+
+
+
+<br>
+
+
+
+<button onclick="checkPassword()">
+
+Unlock 🎁
+
+</button>
+
+
+
+<p id="wrong"></p>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ======================
+DASHBOARD
+====================== -->
+
+
+<section class="page" id="dashboard">
+
+
+<h1 class="dashboard-title">
+
+Welcome Birthday Boy ❤️
+
+</h1>
+
+
+
+<p>
+Your surprise is ready ✨
+</p>
+
+
+
+
+<div class="menu">
+
+
+
+<div class="menu-card"
+onclick="openLetter()">
+
+<span>
+💌
+</span>
+
+<h3>
+Letter
+</h3>
+
+</div>
+
+
+
+
+<div class="menu-card"
+onclick="openGallery()">
+
+<span>
+📸
+</span>
+
+<h3>
+Memories
+</h3>
+
+</div>
+
+
+
+
+<div class="menu-card"
+onclick="openMusic()">
+
+<span>
+🎵
+</span>
+
+<h3>
+Our Song
+</h3>
+
+</div>
+
+
+
+
+
+<div class="menu-card"
+onclick="openCake()">
+
+<span>
+🎂
+</span>
+
+<h3>
+Make A Wish
+</h3>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ======================
+LETTER PAGE
+====================== -->
+
+<section class="page" id="letter">
+
+
+<div class="letter-card">
+
+
+<h1 class="letter-title">
+
+💌 For You ❤️
+
+</h1>
+
+
+
+<div 
+class="letter-text"
+id="typing">
+
+</div>
+
+
+
+<button onclick="backDashboard()">
+
+⬅ Back
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ======================
+GALLERY PAGE
+====================== -->
+
+
+<section class="page" id="gallery">
+
+
+<div class="card">
+
+
+<h1>
+📸 Our Memories
+</h1>
+
+
+
+<div class="gallery">
+
+
+<img src="image/foto1.jpg">
+
+<img src="image/foto2.jpg">
+
+<img src="image/foto3.jpg">
+
+
+</div>
+
+
+
+<button onclick="backDashboard()">
+
+⬅ Back
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ======================
+MUSIC PAGE
+====================== -->
+
+
+<section class="page" id="music">
+
+
+<div class="card">
+
+
+<h1>
+🎵 Our Song
+</h1>
+
+
+
+<p>
+Play our special song ❤️
+</p>
+
+
+
+<audio id="song">
+
+<source src="music/lagu.mp3">
+
+</audio>
+
+
+
+
+<button onclick="playSong()">
+
+▶ Play Music
+
+</button>
+
+
+
+<br>
+
+
+
+<button onclick="backDashboard()">
+
+⬅ Back
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ======================
+CAKE PAGE
+====================== -->
+
+<section class="page" id="cake">
+
+
+<div class="card">
+
+
+<h1>
+
+🎂 Make A Wish
+
+</h1>
+
+
+
+<div class="cake-container">
+
+
+
+<div class="cake">
+
+🎂
+
+</div>
+
+
+
+<div 
+class="candle-area"
+id="candles">
+
+
+<span class="candle">
+🕯️
+</span>
+
+
+<span class="candle">
+🕯️
+</span>
+
+
+<span class="candle">
+🕯️
+</span>
+
+
+<span class="candle">
+🕯️
+</span>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<h2>
+
+22 Years Old ✨
+
+</h2>
+
+
+
+
+<p class="wish-text">
+
+Tutup mata sebentar...<br>
+
+Buat satu harapan terbaik kamu ❤️
+
+</p>
+
+
+
+
+<button onclick="blowCandle()">
+
+💨 Tiup Lilin
+
+</button>
+
+
+
+
+<button 
+id="giftButton"
+class="hidden"
+onclick="changePage('gift')">
+
+
+🎁 Open Final Gift
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+<!-- ======================
+FINAL GIFT PAGE
+====================== -->
+
+
+<section class="page" id="gift">
+
+
+<div class="card">
+
+
+<div 
+class="gift-box"
+onclick="openGift()"
+id="giftBox">
+
+🎁
+
+</div>
+
+
+
+<h1>
+
+A Special Gift For You ❤️
+
+</h1>
+
+
+
+<p id="giftMessage">
+
+Klik hadiah ini ✨
+
+</p>
+
+
+
+<div id="finalContent" class="hidden">
+
+
+<img src="image/special.jpg" class="final-photo">
+
+
+
+<h2>
+
+Happy Birthday Sayang ❤️
+
+</h2>
+
+
+
+<p style="line-height:2">
+
+
+Terima kasih sudah hadir
+dan menjadi seseorang yang spesial.
+
+<br><br>
+
+Semoga umur 22 ini membawa
+banyak kebahagiaan,
+kesuksesan,
+dan semua impian kamu tercapai.
+
+<br><br>
+
+Stay happy always ❤️
+
+
+</p>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ======================
+ENDING PAGE
+====================== -->
+
+
+<section class="page" id="ending">
+
+
+<div class="card">
+
+
+<h1>
+
+🎂 Happy Birthday Sayang ❤️
+
+</h1>
+
+
+
+<h2>
+
+22 Years Old ✨
+
+</h2>
+
+
+
+<p style="margin-top:20px;line-height:2">
+
+
+Semoga hari-hari kamu selalu
+dipenuhi kebahagiaan.
+
+
+<br><br>
+
+
+Terima kasih sudah menjadi
+bagian cerita yang indah.
+
+
+<br><br>
+
+
+I hope your life will always
+be amazing ❤️
+
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+<script>
+
+
+
+// ======================
+// CHANGE PAGE
+// ======================
+
+
+function changePage(page){
+
+
+document
+.querySelectorAll(".page")
+.forEach(item=>{
+
+item.classList.remove("active");
+
+});
+
+
+
+document
+.getElementById(page)
+.classList.add("active");
+
+
+}
+
+
+
+
+
+
+// ======================
+// OPEN PASSWORD
+// ======================
+
+
+function goPassword(){
+
+
+changePage("password");
+
+
+}
+
+
+
+// ======================
+// PASSWORD CHECK
+// ======================
+
+
+function checkPassword(){
+
+
+let input =
+document.getElementById("pass").value;
+
+
+
+if(input === "070626"){
+
+
+changePage("dashboard");
+
+
+}
+
+else{
+
+
+document
+.getElementById("wrong")
+.innerHTML =
+"Password salah 😝 coba lagi ❤️";
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+// ======================
+// LETTER
+// ======================
+
+let message = `
+Happy Birthday Sayang ❤️
+
+Hari ini adalah hari yang sangat spesial,
+karena seseorang yang luar biasa sedang bertambah usia.
+
+Aku mau mengucapkan terima kasih
+karena sudah hadir dan membuat hari-hari aku menjadi lebih berwarna.
+
+Walaupun kita baru kenal,
+aku sudah merasa nyaman saat bersama kamu.
+
+Semoga umur 22 ini membawa banyak kebahagiaan,
+kesehatan, kesuksesan,
+dan semua hal baik yang kamu impikan.
+
+Tetap jadi seseorang yang selalu punya semangat
+dan jangan lupa bahagia ya.
+
+Aku senang bisa mengenal kamu ❤️
+
+`;
+
+
+let i=0;
+
+
+function openLetter(){
+
+changePage("letter");
+
+let text =
+document.getElementById("typing");
+
+text.innerHTML="";
+
+
+i=0;
+
+
+typing();
+
+
+}
+
+
+function typing(){
+
+
+let text =
+message;
+
+
+let area =
+document.getElementById("typing");
+
+
+
+if(i < text.length){
+
+
+area.innerHTML += text.charAt(i);
+
+
+i++;
+
+
+setTimeout(typing,40);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+// ======================
+// GALLERY
+// ======================
+
+
+function openGallery(){
+
+
+changePage("gallery");
+
+
+}
+
+
+
+
+
+
+
+// ======================
+// MUSIC
+// ======================
+
+
+function openMusic(){
+
+
+changePage("music");
+
+
+}
+
+
+
+
+function playSong(){
+
+
+let song =
+document.getElementById("song");
+
+
+song.play();
+
+
+}
+
+
+
+
+
+
+
+
+// ======================
+// CAKE
+// ======================
+
+
+function openCake(){
+
+
+changePage("cake");
+
+
+}
+
+function blowCandle(){
+
+
+let candles =
+document.getElementById("candles");
+
+
+
+candles.classList.add("blown");
+
+
+
+setTimeout(()=>{
+
+
+candles.innerHTML="✨";
+
+
+
+document
+.getElementById("giftButton")
+.classList.remove("hidden");
+
+
+
+},1000);
+
+
+
+}
+
+
+
+
+// ======================
+// BACK
+// ======================
+
+
+function backDashboard(){
+
+
+changePage("dashboard");
+
+
+}
+
+
+
+
+
+
+
+
+// ======================
+// GIFT OPEN
+// ======================
+
+
+function openGift(){
+
+
+let box =
+document.getElementById("giftBox");
+
+
+
+box.innerHTML="✨";
+
+
+
+document
+.getElementById("giftMessage")
+.innerHTML =
+"Gift opened 🎉❤️";
+
+
+
+setTimeout(()=>{
+
+
+document
+.getElementById("finalContent")
+.classList.remove("hidden");
+
+
+confetti();
+
+
+
+},800);
+
+
+
+}
+
+
+
+
+
+
+
+
+// ======================
+// CONFETTI
+// ======================
+
+
+function confetti(){
+
+
+for(let x=0;x<80;x++){
+
+
+let item =
+document.createElement("div");
+
+
+item.innerHTML="✨";
+
+
+item.style.position="fixed";
+
+
+item.style.left =
+Math.random()*100+"%";
+
+
+item.style.top="-20px";
+
+
+item.style.fontSize="25px";
+
+
+item.style.zIndex="999";
+
+
+
+item.style.animation =
+"fall 3s linear";
+
+
+
+document.body.appendChild(item);
+
+
+
+setTimeout(()=>{
+
+
+item.remove();
+
+
+},3000);
+
+
+
+}
+
+
+}
+
+
+
+
+</script>
+
+
+
+
+
+<style>
+
+
+@keyframes fall{
+
+
+from{
+
+transform:
+translateY(0)
+rotate(0);
+
+}
+
+
+to{
+
+
+transform:
+translateY(100vh)
+rotate(360deg);
+
+
+}
+
+
+}
+
+
+
+</style>
+
+
+
+
+
+</body>
+
+</html>
